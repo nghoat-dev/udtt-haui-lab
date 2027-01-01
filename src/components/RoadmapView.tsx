@@ -14,6 +14,8 @@ import {
   Target,
 } from 'lucide-react';
 import { HAUI_EXAM_RULES, ROADMAP_PHASES } from '../data/roadmapData';
+import { PRACTICE_PROBLEMS } from '../data/practiceData';
+import { THEORY_CHAPTERS } from '../data/theoryData';
 import { TabId } from '../types';
 
 interface RoadmapViewProps {
@@ -102,13 +104,13 @@ export function RoadmapView({
             <div className="mt-4 grid grid-cols-3 gap-2 text-center">
               <div className="rounded-lg bg-slate-900/60 p-2">
                 <div className="text-base font-bold text-white">
-                  {completedChapters.length}/7
+                  {completedChapters.length}/{THEORY_CHAPTERS.length}
                 </div>
                 <div className="text-[11px] text-slate-300">Chương LT</div>
               </div>
               <div className="rounded-lg bg-slate-900/60 p-2">
                 <div className="text-base font-bold text-white">
-                  {completedProblems.length}/8
+                  {completedProblems.length}/{PRACTICE_PROBLEMS.length}
                 </div>
                 <div className="text-[11px] text-slate-300">Bài Lab</div>
               </div>

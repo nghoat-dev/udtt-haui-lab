@@ -634,6 +634,7 @@ export function VisualizerView({ initialLab }: VisualizerViewProps) {
                 </span>
                 <button
                   type="button"
+                  aria-label="Bước BMH trước"
                   disabled={safeBmhIdx <= 0}
                   onClick={() => setBmhIdx((v) => Math.max(0, v - 1))}
                   className="rounded-lg border border-slate-300 bg-white p-1.5 text-slate-700 disabled:opacity-40"
@@ -642,6 +643,7 @@ export function VisualizerView({ initialLab }: VisualizerViewProps) {
                 </button>
                 <button
                   type="button"
+                  aria-label="Bước BMH tiếp theo"
                   disabled={safeBmhIdx >= bmhData.steps.length - 1}
                   onClick={() => setBmhIdx((v) => Math.min(bmhData.steps.length - 1, v + 1))}
                   className="rounded-lg border border-slate-300 bg-white p-1.5 text-slate-700 disabled:opacity-40"
@@ -650,6 +652,7 @@ export function VisualizerView({ initialLab }: VisualizerViewProps) {
                 </button>
                 <button
                   type="button"
+                  aria-label="Đặt lại mô phỏng BMH"
                   onClick={() => setBmhIdx(0)}
                   className="rounded-lg border border-slate-300 bg-white p-1.5 text-slate-700"
                 >
